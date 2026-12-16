@@ -1,6 +1,6 @@
 import Link from "next/link";
 import JsonLd from "./JsonLd";
-import ImageSlot from "./ImageSlot";
+import BrandIllustration from "./BrandIllustration";
 import { Rich } from "./RichText";
 import { contact } from "../lib/nav";
 
@@ -200,15 +200,15 @@ export default function ServicePage({ page, schema }) {
               </p>
             ) : null}
           </div>
-          <ImageSlot alt={images[0].alt} note={images[0].note} />
+          <BrandIllustration scene={images[0].scene} alt={images[0].alt} />
         </div>
       </section>
 
       {images.length > 1 ? (
-        <section aria-label="Image alt text" className="bg-paper">
+        <section aria-label="Service illustrations" className="bg-paper">
           <div className="mx-auto grid max-w-6xl gap-4 px-4 pb-12 sm:grid-cols-3 sm:px-6">
             {images.slice(1).map((image) => (
-              <ImageSlot key={image.alt} alt={image.alt} />
+              <BrandIllustration key={image.scene} scene={image.scene} alt={image.alt} />
             ))}
           </div>
         </section>
