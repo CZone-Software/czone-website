@@ -1,0 +1,147 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.czonesoftware.com/managed-it-operations#service",
+      "name": "Managed IT Operations",
+      "serviceType": "Managed IT operations",
+      "description": "24x7 security operations (SOC), network operations (NOC), cloud FinOps across AWS, Azure and GCP, cloud/infrastructure operations and SRE, 24x7 L1–L3 service desk and ITSM/ServiceNow operations.",
+      "url": "https://www.czonesoftware.com/managed-it-operations",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://www.czonesoftware.com/#organization",
+        "name": "CZone Software India Pvt. Ltd.",
+        "alternateName": "CZone Software",
+        "url": "https://www.czonesoftware.com/",
+        "logo": "https://www.czonesoftware.com/czone-mark.png",
+        "email": "info@czonesoftware.com",
+        "telephone": "+91-73860-31488",
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "name": "Bengaluru head office",
+            "streetAddress": "71, 6th Main Rd, HAL 2nd Stage, Indiranagar",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "postalCode": "560008",
+            "addressCountry": "IN"
+          },
+          {
+            "@type": "PostalAddress",
+            "name": "Hyderabad office",
+            "streetAddress": "Madhapur",
+            "addressLocality": "Hyderabad",
+            "addressRegion": "Telangana",
+            "addressCountry": "IN"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/czonesoftware",
+          "https://x.com/czonesoftware",
+          "https://www.facebook.com/czonesoftware",
+          "https://www.instagram.com/czonesoftware",
+          "https://www.youtube.com/@czonesoftware"
+        ]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Managed IT Operations",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Security Operations (SOC)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Network Operations (NOC)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cloud FinOps"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cloud/infrastructure operations and SRE"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "24x7 L1–L3 service desk"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "ITSM and ServiceNow operations"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.czonesoftware.com/managed-it-operations#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does your SOC service include?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "24x7 security monitoring, SIEM alert triage, incident response support, vulnerability management and identity and access operations, with escalation paths and reporting agreed upfront."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do we need to buy new security or monitoring tools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. We work with your existing SIEM, monitoring and ITSM tools wherever possible and recommend changes only where there is a clear gap."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Cloud FinOps reduce our cloud bill?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We make spend visible and owned through allocation and tagging, remove waste through rightsizing, optimise commitments with reserved instances and savings plans, and catch overspend early with budgets and anomaly alerts. A monthly review keeps savings on track."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which clouds do you support for FinOps?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AWS, Azure and GCP, including multi-cloud environments."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What SLAs do you offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SLAs are agreed per service and priority level during onboarding, covering response and resolution times and uptime reporting."
+          }
+        }
+      ]
+    }
+  ]
+}

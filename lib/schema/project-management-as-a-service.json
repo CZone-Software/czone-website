@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.czonesoftware.com/project-management-as-a-service#service",
+      "name": "Project Management as a Service (PMaaS)",
+      "serviceType": "Project management as a service",
+      "description": "On-demand project and program managers, PMO setup and operation, Scrum Masters and agile coaches, governance, RAID and status reporting, on part-time, full-time or outcome-based engagements.",
+      "url": "https://www.czonesoftware.com/project-management-as-a-service",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://www.czonesoftware.com/#organization",
+        "name": "CZone Software India Pvt. Ltd.",
+        "alternateName": "CZone Software",
+        "url": "https://www.czonesoftware.com/",
+        "logo": "https://www.czonesoftware.com/czone-mark.png",
+        "email": "info@czonesoftware.com",
+        "telephone": "+91-73860-31488",
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "name": "Bengaluru head office",
+            "streetAddress": "71, 6th Main Rd, HAL 2nd Stage, Indiranagar",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "postalCode": "560008",
+            "addressCountry": "IN"
+          },
+          {
+            "@type": "PostalAddress",
+            "name": "Hyderabad office",
+            "streetAddress": "Madhapur",
+            "addressLocality": "Hyderabad",
+            "addressRegion": "Telangana",
+            "addressCountry": "IN"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/czonesoftware",
+          "https://x.com/czonesoftware",
+          "https://www.facebook.com/czonesoftware",
+          "https://www.instagram.com/czonesoftware",
+          "https://www.youtube.com/@czonesoftware"
+        ]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Project Management as a Service (PMaaS)",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "On-demand project and program managers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "PMO setup and running"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Scrum Masters and agile coaches"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Governance, RAID and status reporting"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Project tooling setup and administration"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.czonesoftware.com/project-management-as-a-service#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Project Management as a Service (PMaaS)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PMaaS gives you experienced project managers, PMO leads, Scrum Masters or agile coaches on demand, engaged as a service rather than hired as permanent staff. You get delivery leadership quickly, and only for as long as you need it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can a project manager start?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually soon after a confirmed brief, depending on the domain and seniority required. You meet the proposed PM before they start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you set up a PMO from scratch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We design the PMO operating model — intake, prioritisation, standards, governance and reporting — set up the tooling, and either run it for you or train your team to run it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which project tools do your managers use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our team works with Jira, MS Project, ServiceNow SPM and Zoho Projects, and can adapt to the tools you already have."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What engagement models do you offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Part-time (fractional), full-time (dedicated) and outcome-based engagements. We'll recommend the right model for the size and risk of your initiative."
+          }
+        }
+      ]
+    }
+  ]
+}

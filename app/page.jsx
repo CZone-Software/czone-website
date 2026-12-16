@@ -1,296 +1,231 @@
 import Link from "next/link";
-import Image from "next/image";
+import JsonLd from "../components/JsonLd";
+import ImageSlot from "../components/ImageSlot";
+import { Rich } from "../components/RichText";
+import { contact, industries, serviceLinks } from "../lib/nav";
+import { pageMeta } from "../lib/seo";
+import organization from "../lib/schema/organization.json";
 
-const pillars = [
-  {
-    title: "Licensing & advisory",
-    body: "The Zoho ecosystem is huge — 55+ apps and counting. As an Authorized Zoho Partner we help you choose the right editions and licenses for where your business is today, so you never pay for shelf-ware.",
-  },
-  {
-    title: "Implementation",
-    body: "Software only pays off when it goes live cleanly. We map your processes, migrate your data, configure your workspace and launch on a plan — not on hope.",
-  },
-  {
-    title: "Customisation & integration",
-    body: "Out-of-the-box rarely fits growing businesses. We tailor Zoho to your workflows and connect it to the systems you already run, so your data flows where you need it.",
-  },
-  {
-    title: "Training & support",
-    body: "Adoption is where projects live or die. We train your team in plain language and stay on hand after go-live, so the system your people use is the system you paid for.",
-  },
-];
+export const metadata = pageMeta({
+  title: "CZone Software | IT Staffing & Managed IT Services India",
+  description:
+    "IT staffing, managed IT operations, application support, project management, back office and web services from Bengaluru and Hyderabad, across India.",
+  path: "/",
+  ogTitle: "CZone Software — IT Services, Staffing & Operations Partner in India",
+  ogDescription:
+    "Vetted IT talent, 24x7 IT operations, application and infrastructure support, PMaaS, back office and web services — one accountable partner, across India.",
+  keywords: [
+    "IT staffing and managed IT services in India",
+    "IT services company in Bengaluru",
+    "IT services company in Hyderabad",
+    "IT staffing company in India",
+    "managed IT services India",
+    "application support services India",
+    "project management as a service India",
+    "back office outsourcing India",
+  ],
+  image: true,
+});
 
-const solutions = [
+const why = [
   {
-    name: "Zoho One",
-    logo: "/zoho/one.svg",
-    blurb: "The all-in-one operating system for business — 55+ integrated apps under one license.",
+    h3: "One partner, six capabilities",
+    body: "Staffing, IT operations, application support, project management, back office and web: use one, or combine them with a single point of accountability.",
   },
   {
-    name: "Zoho CRM",
-    logo: "/zoho/crm.svg",
-    blurb: "Pipeline, automation and sales insight configured around how your team actually sells.",
+    h3: "Teams in Bengaluru and Hyderabad",
+    body: "Offices in Indiranagar, Bengaluru and Madhapur, Hyderabad, serving clients across India.",
   },
   {
-    name: "Zoho Books & Finance",
-    logo: "/zoho/books.svg",
-    blurb: "Accounting, invoicing and inventory that stay in sync with the rest of your stack.",
+    h3: "Engagement models that fit how you buy",
+    body: "Contract, dedicated team, shared pool, SLA-based, FTE or per-transaction: commercials that suit your procurement process.",
   },
   {
-    name: "Zoho Desk",
-    logo: "/zoho/desk.svg",
-    blurb: "Helpdesk and customer support tooling that keeps response times short and customers loyal.",
-  },
-  {
-    name: "Zoho People & Recruit",
-    logo: "/zoho/people.svg",
-    blurb: "HR and recruitment software to hire, onboard and grow your team without the paperwork.",
-  },
-  {
-    name: "Zoho Analytics",
-    logo: "/zoho/analytics.svg",
-    blurb: "Dashboards and reporting that turn scattered data into decisions you can trust.",
-  },
-  {
-    name: "Zoho Creator",
-    logo: "/zoho/creator.svg",
-    blurb: "Custom low-code apps for the processes no off-the-shelf product was built for.",
-  },
-  {
-    name: "Integrations",
-    blurb: "Reliable connections between Zoho and your other mission-critical systems.",
+    h3: "Plain English, real accountability",
+    body: "Honest advice, clear SLAs and reporting your leadership can actually use. We measure success by outcomes, not invoices.",
   },
 ];
 
 const steps = [
   {
-    n: "1",
-    title: "Discover",
-    body: "We sit down with you, map your processes and find where software is holding you back.",
+    h3: "1. Discover",
+    body: "We take the time to understand your goals, constraints and where things are stuck.",
   },
   {
-    n: "2",
-    title: "Design",
-    body: "You get a clear solution blueprint: the right Zoho apps, editions, licenses and integrations.",
+    h3: "2. Design",
+    body: "You get a clear plan: the right people, model, SLAs and commercials.",
   },
   {
-    n: "3",
-    title: "Implement",
-    body: "We configure, customise, migrate your data and test — then launch on schedule.",
+    h3: "3. Deliver",
+    body: "We mobilise quickly and report honestly, against measures agreed upfront.",
   },
   {
-    n: "4",
-    title: "Adopt & grow",
-    body: "Training, documentation and ongoing support so the system sticks and scales with you.",
+    h3: "4. Improve",
+    body: "Regular reviews, so the service gets better and scales with you.",
   },
-];
-
-const industries = [
-  "Professional services",
-  "Wholesale & distribution",
-  "Manufacturing",
-  "Retail & e-commerce",
-  "Healthcare",
-  "Real estate",
-  "Not-for-profits",
-  "Startups & SMBs",
 ];
 
 export default function Home() {
   return (
     <>
-      {/* ─── Hero ─── */}
+      <JsonLd data={organization} />
+
       <section className="relative overflow-hidden bg-paper">
         <div className="dots dots-fade absolute inset-0" aria-hidden="true" />
-        <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-4 py-20 sm:px-6 md:grid-cols-2 md:py-28">
+        <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-16 sm:px-6 md:grid-cols-2 md:py-24">
           <div>
-            <p className="eyebrow">Authorized Zoho Partner</p>
-            <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-              Get into the zone where <span className="text-royal">Zoho just works</span>
+            <p className="eyebrow">IT services · Staffing · Operations</p>
+            <h1 className="mt-4 font-display text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-5xl">
+              IT Staffing, Managed IT and Support Services in India
             </h1>
-            <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink/70">
-              CZone Software helps you choose, license, implement and adopt the
-              Zoho ecosystem — so your team spends less time fighting software
-              and more time growing the business.
+            <p className="mt-5 font-display text-2xl font-semibold leading-snug text-royal sm:text-3xl">
+              Get into the zone where IT just works.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-ink/70">
+              CZone Software helps companies across India hire vetted technology talent, run IT
+              operations around the clock, keep applications and infrastructure healthy, and get
+              projects and back office work done right, from our offices in Bengaluru and Hyderabad.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/contact"
+                href="#services"
                 className="rounded-full bg-royal px-7 py-3.5 text-sm font-semibold text-white shadow-lift transition hover:bg-deepblue"
-              >
-                Book a free consultation
-              </Link>
-              <Link
-                href="/services"
-                className="rounded-full border-2 border-ink/15 bg-white px-7 py-3.5 text-sm font-semibold text-ink transition hover:border-royal hover:text-royal"
               >
                 Explore our services
               </Link>
+              <Link
+                href="/contact"
+                className="rounded-full border-2 border-ink/15 bg-white px-7 py-3.5 text-sm font-semibold text-ink transition hover:border-royal hover:text-royal"
+              >
+                Talk to us
+              </Link>
             </div>
+            <p className="mt-6 text-sm font-medium leading-relaxed text-ink/80">
+              <Rich value="[Add client count] clients · [Add years in business] years · [Add professionals deployed or team size]" />
+            </p>
+            <p className="mt-3 text-sm">
+              <Rich value="[Add OG image, 1200x630]" />
+            </p>
           </div>
-
-          <div className="relative mx-auto w-full max-w-md">
-            <div className="overflow-hidden rounded-3xl bg-white shadow-lift ring-1 ring-ink/5">
-              <Image
-                src="/czone-hero.jpg"
-                alt="CZone Software — Zoho Authorized Partner desk plaque in our Bengaluru office"
-                width={1200}
-                height={800}
-                priority
-                className="h-auto w-full"
-              />
-              <p className="bg-tint px-4 py-3 text-center text-sm font-semibold text-royal">
-                Zoho reselling · implementation · support
-              </p>
-            </div>
+          <div>
+            <ImageSlot
+              alt="CZone Software team collaborating in the Bengaluru office"
+              note="[Add new hero image of the CZone team/office] [Add new hero image; retire the Zoho partner plaque photo]"
+            />
+            <p className="mt-3 text-center text-sm font-semibold text-royal">
+              IT staffing · Managed IT operations · Application support
+            </p>
           </div>
         </div>
       </section>
 
-      {/* ─── Pillars ─── */}
-      <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6" id="pillars">
-        <p className="eyebrow">What we do</p>
-        <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
-          One partner, end to end — from license to launch to long after
+      <section id="services" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+        <h2 className="max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
+          Six services, one accountable partner
         </h2>
-        <div className="mt-12 grid gap-6 sm:grid-cols-2">
-          {pillars.map((p) => (
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink/70">
+          Engage us for one service or combine several. Either way, you get one team that is
+          accountable for the outcome.
+        </p>
+        <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {serviceLinks.map((service, index) => (
             <article
-              key={p.title}
-              className="rounded-2xl border border-ink/10 bg-white p-7 shadow-card transition hover:-translate-y-1 hover:shadow-lift"
+              key={service.href}
+              className="flex flex-col rounded-2xl border border-ink/10 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lift"
             >
-              <h3 className="font-display text-xl font-bold text-royal">{p.title}</h3>
-              <p className="mt-3 leading-relaxed text-ink/70">{p.body}</p>
+              <span
+                role="img"
+                aria-label={`${service.label} icon`}
+                className="flex h-11 w-11 items-center justify-center rounded-xl bg-tint font-display text-lg font-bold text-royal"
+              >
+                {index + 1}
+              </span>
+              <h3 className="mt-4 font-display text-xl font-bold">{service.h3}</h3>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-ink/70">{service.blurb}</p>
+              <Link
+                href={service.href}
+                className="mt-5 text-sm font-semibold text-royal hover:underline"
+              >
+                {service.cta}
+              </Link>
             </article>
           ))}
         </div>
       </section>
 
-      {/* ─── Solutions ─── */}
-      <section className="relative overflow-hidden bg-ink py-20 text-white" id="solutions">
-        <div className="dots-dense absolute inset-0 opacity-40" aria-hidden="true" />
-        <div className="relative mx-auto max-w-6xl px-4 sm:px-6">
-          <p className="eyebrow !text-amber">Solutions powered by Zoho</p>
-          <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
-            The whole Zoho ecosystem, matched to your business
-          </h2>
-          <p className="mt-4 max-w-2xl text-white/70">
-            SMB through enterprise and everything in between — we implement the
-            apps below individually or as one connected platform.
-          </p>
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {solutions.map((s) => (
-              <article
-                key={s.name}
-                className="rounded-2xl bg-white/[0.06] p-6 ring-1 ring-white/10 backdrop-blur transition hover:bg-white/[0.12]"
-              >
-                {s.logo ? (
-                  <span className="inline-flex h-10 items-center rounded-lg bg-white px-3">
-                    <Image src={s.logo} alt={`${s.name} logo`} width={96} height={28} className="h-6 w-auto" />
-                  </span>
-                ) : (
-                  <span className="inline-flex h-10 items-center rounded-lg bg-white/10 px-3 font-display text-sm font-bold text-amber ring-1 ring-white/20">
-                    API ⇄
-                  </span>
-                )}
-                <h3 className="mt-4 font-display text-lg font-bold text-amber">{s.name}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/75">{s.blurb}</p>
+      <section className="bg-paper py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Why CZone</h2>
+          <div className="mt-10 grid gap-5 md:grid-cols-2">
+            {why.map((item) => (
+              <article key={item.h3} className="rounded-2xl border border-ink/10 bg-white p-6 shadow-card">
+                <h3 className="font-display text-lg font-bold text-royal">{item.h3}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/70">{item.body}</p>
               </article>
             ))}
           </div>
+          <p className="mt-8 text-sm font-medium leading-relaxed text-ink/80">
+            <Rich value="[Add client count] · [Add certifications, e.g. ISO 27001, only if held] · [Add a client testimonial with permission]" />
+          </p>
         </div>
       </section>
 
-      {/* ─── Process ─── */}
-      <section className="mx-auto max-w-6xl px-4 py-20 sm:px-6" id="process">
-        <p className="eyebrow">How we work</p>
-        <h2 className="mt-3 max-w-2xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
-          A four-step path from “it’s a mess” to “it just works”
-        </h2>
-        <ol className="mt-12 grid gap-6 md:grid-cols-4">
-          {steps.map((s) => (
-            <li key={s.n} className="relative rounded-2xl bg-tint p-7">
-              <span className="font-display text-4xl font-extrabold text-royal/30">{s.n}</span>
-              <h3 className="mt-2 font-display text-lg font-bold">{s.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-ink/70">{s.body}</p>
-            </li>
+      <section id="industries" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+        <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Industries we serve</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink/70">
+          We work with technology, operations and HR leaders across India&apos;s fastest-moving
+          sectors, and we understand the pace, compliance expectations and hiring realities of each
+          one.
+        </p>
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {industries.map((industry) => (
+            <article key={industry.title} className="rounded-2xl bg-tint p-6">
+              <h3 className="font-display text-lg font-bold">{industry.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-ink/70">{industry.body}</p>
+            </article>
           ))}
-        </ol>
-      </section>
-
-      {/* ─── Why CZone ─── */}
-      <section className="bg-paper py-20">
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 sm:px-6 md:grid-cols-2">
-          <div>
-            <p className="eyebrow">Why CZone</p>
-            <h2 className="mt-3 font-display text-3xl font-bold tracking-tight sm:text-4xl">
-              Approachable experts, invested in your outcome
-            </h2>
-            <p className="mt-5 leading-relaxed text-ink/70">
-              As an Authorized Zoho Partner, we don’t just sell licenses — we
-              take responsibility for results. That means honest advice about
-              what you actually need, transparent pricing, deep discovery
-              before a single setting is changed, and a team that picks up the
-              phone after go-live.
-            </p>
-            <ul className="mt-6 space-y-3 text-ink/80">
-              {[
-                "Authorized Zoho Partner status — direct access to Zoho resources and pricing",
-                "Implementation-first mindset: adoption is the goal, not the invoice",
-                "Plain-language training for every team, not just admins",
-                "Support that continues long after launch day",
-              ].map((item) => (
-                <li key={item} className="flex gap-3">
-                  <span className="mt-1.5 h-2.5 w-2.5 flex-none rounded-full bg-amber" aria-hidden="true" />
-                  <span>{item}</span>
-                </li>
-              ))}
-            </ul>
-            <Link
-              href="/about"
-              className="mt-8 inline-block rounded-full border-2 border-royal px-7 py-3 text-sm font-semibold text-royal transition hover:bg-royal hover:text-white"
-            >
-              More about us
-            </Link>
-          </div>
-
         </div>
       </section>
 
-      {/* ─── Industries ─── */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <h2 className="text-center text-sm font-semibold uppercase tracking-[0.18em] text-ink/50">
-          Industries we work with
-        </h2>
-        <ul className="mt-8 flex flex-wrap justify-center gap-3">
-          {industries.map((i) => (
-            <li
-              key={i}
-              className="rounded-full border border-ink/15 px-5 py-2 text-sm font-medium text-ink/70"
-            >
-              {i}
-            </li>
-          ))}
-        </ul>
+      <section className="bg-paper py-16 sm:py-20">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">How we work</h2>
+          <ol className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+            {steps.map((step) => (
+              <li key={step.h3} className="rounded-2xl bg-white p-6 shadow-card">
+                <h3 className="font-display text-lg font-bold">{step.h3}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/70">{step.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
 
-      {/* ─── CTA ─── */}
-      <section className="relative overflow-hidden bg-royal py-20 text-white">
+      <section className="relative overflow-hidden bg-royal py-16 text-white sm:py-20">
         <div className="dots-dense absolute inset-0 opacity-50" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
           <h2 className="font-display text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Ready to simplify and supercharge your business with Zoho?
+            Tell us where it hurts.
           </h2>
-          <p className="mt-4 text-white/85">
-            Tell us where it hurts. We’ll show you what the right Zoho setup
-            can do — no obligation, no jargon.
+          <p className="mt-4 text-base leading-relaxed text-white/90 sm:text-lg">
+            Whether you need one engineer, a 24x7 operations team or a back office process taken off
+            your plate, a short conversation is usually enough to see whether CZone is the right
+            fit. No obligation, no jargon.
           </p>
-          <Link
-            href="/contact"
-            className="mt-8 inline-block rounded-full bg-amber px-8 py-4 text-sm font-bold text-ink shadow-lift transition hover:brightness-105"
-          >
-            Chat with us
-          </Link>
+          <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row sm:flex-wrap">
+            <Link
+              href="/contact"
+              className="rounded-full bg-amber px-8 py-4 text-sm font-bold text-ink shadow-lift transition hover:brightness-105"
+            >
+              Talk to us
+            </Link>
+            <a href={`mailto:${contact.email}`} className="text-sm font-semibold underline">
+              {contact.email}
+            </a>
+            <a href={contact.phoneHref} className="text-sm font-semibold underline">
+              {contact.phoneDisplay}
+            </a>
+          </div>
         </div>
       </section>
     </>

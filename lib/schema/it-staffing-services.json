@@ -1,0 +1,140 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://www.czonesoftware.com/it-staffing-services#service",
+      "name": "Staffing & Sourcing",
+      "serviceType": "IT staffing and recruitment",
+      "description": "Contract staffing, contract-to-hire, permanent placement, dedicated offshore/onsite teams and vendor empanelment for IT roles across India, delivered from Hyderabad and Bengaluru.",
+      "url": "https://www.czonesoftware.com/it-staffing-services",
+      "provider": {
+        "@type": "Organization",
+        "@id": "https://www.czonesoftware.com/#organization",
+        "name": "CZone Software India Pvt. Ltd.",
+        "alternateName": "CZone Software",
+        "url": "https://www.czonesoftware.com/",
+        "logo": "https://www.czonesoftware.com/czone-mark.png",
+        "email": "info@czonesoftware.com",
+        "telephone": "+91-73860-31488",
+        "address": [
+          {
+            "@type": "PostalAddress",
+            "name": "Bengaluru head office",
+            "streetAddress": "71, 6th Main Rd, HAL 2nd Stage, Indiranagar",
+            "addressLocality": "Bengaluru",
+            "addressRegion": "Karnataka",
+            "postalCode": "560008",
+            "addressCountry": "IN"
+          },
+          {
+            "@type": "PostalAddress",
+            "name": "Hyderabad office",
+            "streetAddress": "Madhapur",
+            "addressLocality": "Hyderabad",
+            "addressRegion": "Telangana",
+            "addressCountry": "IN"
+          }
+        ],
+        "sameAs": [
+          "https://www.linkedin.com/company/czonesoftware",
+          "https://x.com/czonesoftware",
+          "https://www.facebook.com/czonesoftware",
+          "https://www.instagram.com/czonesoftware",
+          "https://www.youtube.com/@czonesoftware"
+        ]
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Staffing & Sourcing",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract staffing"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contract-to-hire"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Permanent placement / direct hire"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dedicated offshore and onsite teams"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vendor empanelment and MSP/VMS programmes"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.czonesoftware.com/it-staffing-services#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How quickly can you share profiles?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For most mainstream IT roles we share a first shortlist within days of a confirmed brief. Niche or senior roles can take longer, and we'll give you a realistic timeline at intake."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you screen candidates technically?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every candidate is assessed against your brief before submission, covering core skills, hands-on experience and communication. You can also share your own assessment and we'll use it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who handles payroll and compliance for contract staff?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We do. Contract professionals are on CZone's payroll, and we manage salaries, PF, ESI, PT, TDS and background verification. You receive one consolidated invoice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you work with our MSP or VMS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We are comfortable working through vendor panels, MSPs and VMS portals, following your submission formats, rate cards and SLAs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if a placed candidate leaves or doesn't perform?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We provide a replacement within the agreed guarantee period at no extra recruitment cost."
+          }
+        }
+      ]
+    }
+  ]
+}
