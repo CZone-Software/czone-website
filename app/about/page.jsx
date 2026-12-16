@@ -122,21 +122,12 @@ export default function About() {
             </div>
           ))}
           <div className="rounded-2xl bg-tint p-6">
-            <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-royal">Founded</dt>
-            <dd className="mt-2 font-display text-lg font-bold">
-              <Rich value="[Add year founded]" />
-            </dd>
-          </div>
-          <div className="rounded-2xl bg-tint p-6">
-            <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-royal">Team</dt>
-            <dd className="mt-2 font-display text-lg font-bold">
-              <Rich value="[Add team size]" />
-            </dd>
+            <dt className="text-xs font-semibold uppercase tracking-[0.16em] text-royal">
+              Combined leadership experience in IT consulting
+            </dt>
+            <dd className="mt-2 font-display text-3xl font-extrabold tracking-tight">42+ years</dd>
           </div>
         </dl>
-        <p className="mt-6 text-sm">
-          <Rich value="[Add foundingDate once confirmed]" />
-        </p>
       </section>
 
       <section className="bg-paper py-16 sm:py-20">

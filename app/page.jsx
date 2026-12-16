@@ -2,6 +2,7 @@ import Link from "next/link";
 import JsonLd from "../components/JsonLd";
 import ImageSlot from "../components/ImageSlot";
 import { Rich } from "../components/RichText";
+import ProofStat from "../components/ProofStat";
 import { contact, industries, serviceLinks } from "../lib/nav";
 import { pageMeta } from "../lib/seo";
 import organization from "../lib/schema/organization.json";
@@ -100,9 +101,7 @@ export default function Home() {
                 Talk to us
               </Link>
             </div>
-            <p className="mt-6 text-sm font-medium leading-relaxed text-ink/80">
-              <Rich value="[Add client count] clients · [Add years in business] years · [Add professionals deployed or team size]" />
-            </p>
+            <ProofStat className="mt-6" />
             <p className="mt-3 text-sm">
               <Rich value="[Add OG image, 1200x630]" />
             </p>
@@ -164,9 +163,12 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <p className="mt-8 text-sm font-medium leading-relaxed text-ink/80">
-            <Rich value="[Add client count] · [Add certifications, e.g. ISO 27001, only if held] · [Add a client testimonial with permission]" />
-          </p>
+          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end">
+            <ProofStat />
+            <p className="text-sm font-medium leading-relaxed text-ink/80">
+              <Rich value="[Add certifications, e.g. ISO 27001, only if held] · [Add a client testimonial with permission]" />
+            </p>
+          </div>
         </div>
       </section>
 
