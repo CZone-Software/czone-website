@@ -1,5 +1,4 @@
 import Link from "next/link";
-import ImageSlot from "../../components/ImageSlot";
 import Offices from "../../components/Offices";
 import { Rich } from "../../components/RichText";
 import { pageMeta } from "../../lib/seo";
@@ -71,9 +70,6 @@ export default function About() {
               work with a single accountable partner.
             </p>
           </div>
-          <p className="mt-6 text-sm">
-            <Rich value="[Add OG image, 1200x630]" />
-          </p>
         </div>
       </section>
 
@@ -90,7 +86,7 @@ export default function About() {
       </section>
 
       <section className="bg-paper py-16 sm:py-20">
-        <div className="mx-auto grid max-w-6xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <div>
             <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">Where we are</h2>
             <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink/75">
@@ -101,13 +97,6 @@ export default function About() {
             <div className="mt-8">
               <Offices />
             </div>
-          </div>
-          <div className="grid gap-4">
-            <ImageSlot
-              alt="CZone Software office in Indiranagar, Bengaluru"
-              note="[Add photos]"
-            />
-            <ImageSlot alt="CZone Software team in Madhapur, Hyderabad" note="[Add photos]" />
           </div>
         </div>
       </section>

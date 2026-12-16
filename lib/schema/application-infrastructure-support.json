@@ -122,7 +122,7 @@
           "name": "How do you handle transition from our current team or vendor?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Through a structured four-stage transition: discovery, shadow, reverse shadow and steady state, with documentation and runbooks built along the way."
+            "text": "Through a structured four-stage transition: discovery, shadow, reverse shadow and steady state, with documentation and runbooks built along the way. It finishes when the shadow work shows we can carry the estate."
           }
         },
         {

@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Script from "next/script";
 import Offices from "../../components/Offices";
-import { Rich } from "../../components/RichText";
 import { contact } from "../../lib/nav";
 
 /*
@@ -104,9 +103,6 @@ export default function ContactForm() {
           <p className="mt-5 max-w-2xl text-lg text-ink/70">
             A short conversation is usually enough to see whether CZone is the right fit. No
             obligation, no jargon.
-          </p>
-          <p className="mt-4 text-sm">
-            <Rich value="[Add OG image, 1200x630]" />
           </p>
         </div>
       </section>

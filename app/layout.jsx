@@ -30,6 +30,14 @@ export const metadata = {
       "Vetted IT talent, 24x7 IT operations, application and infrastructure support, PMaaS, back office and web services — one accountable partner, across India.",
     url: "https://www.czonesoftware.com/",
     siteName: "CZone Software",
+    images: [
+      {
+        url: "https://www.czonesoftware.com/og/home.jpg",
+        width: 1200,
+        height: 630,
+        alt: "IT professionals collaborating on cloud and infrastructure dashboards in a modern office",
+      },
+    ],
   },
 };
 

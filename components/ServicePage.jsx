@@ -38,7 +38,7 @@ function Section({ section, index }) {
   const band = index % 2 === 0 ? "bg-white" : "bg-paper";
 
   return (
-    <section className={`${band} py-14 sm:py-16`}>
+    <section id={section.id} className={`${band} scroll-mt-24 py-14 sm:py-16`}>
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <h2 className="max-w-3xl font-display text-3xl font-bold tracking-tight sm:text-4xl">
           {section.h2}
@@ -87,6 +87,28 @@ function Section({ section, index }) {
               </li>
             ))}
           </ol>
+        ) : null}
+
+        {section.layout === "stories" && section.items ? (
+          <div className="mt-10 grid gap-5 lg:grid-cols-2">
+            {section.items.map((item) => (
+              <article key={item.h3} className="rounded-2xl border border-ink/10 bg-white p-6 shadow-card">
+                <h3 className="font-display text-lg font-bold">{item.h3}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/75">
+                  <span className="font-semibold text-ink">Challenge. </span>
+                  {item.challenge}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-ink/75">
+                  <span className="font-semibold text-ink">What we did. </span>
+                  {item.did}
+                </p>
+                <p className="mt-2 text-sm leading-relaxed text-ink/75">
+                  <span className="font-semibold text-ink">Outcome. </span>
+                  {item.outcome}
+                </p>
+              </article>
+            ))}
+          </div>
         ) : null}
 
         {section.layout === "faq" && section.items ? (
@@ -177,9 +199,6 @@ export default function ServicePage({ page, schema }) {
                 <Rich value={hero.proof} />
               </p>
             ) : null}
-            <p className="mt-4 text-sm">
-              <Rich value="[Add OG image, 1200x630]" />
-            </p>
           </div>
           <ImageSlot alt={images[0].alt} note={images[0].note} />
         </div>

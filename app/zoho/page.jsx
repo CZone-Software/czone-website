@@ -70,9 +70,6 @@ export default function ZohoPage() {
               Explore CZone&apos;s services
             </Link>
           </div>
-          <p className="mt-6 text-sm">
-            <Rich value="[Add OG image, 1200x630]" />
-          </p>
         </div>
       </section>
 

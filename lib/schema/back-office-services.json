@@ -107,7 +107,7 @@
           "name": "Do you file GST and TDS returns?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "We prepare the working data, reconciliations and reports that your filings depend on, and work alongside your chartered accountant."
+            "text": "We prepare the working data, reconciliations and reports that your filings depend on, and work alongside your chartered accountant. Filing stays with your accountant unless that is separately agreed."
           }
         },
         {
@@ -131,7 +131,7 @@
           "name": "How long does it take to get started?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each transition includes process documentation and a parallel run with your team before we take over fully, so timelines depend on the process and volumes."
+            "text": "Each transition includes process documentation and a parallel run with your team before we take over fully. How long that takes follows the process and the volumes, and we say so after we have seen them."
           }
         }
       ]

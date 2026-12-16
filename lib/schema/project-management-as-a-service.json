@@ -107,7 +107,7 @@
           "name": "How quickly can a project manager start?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Usually soon after a confirmed brief, depending on the domain and seniority required. You meet the proposed PM before they start."
+            "text": "You meet the proposed project manager before they start. When that can happen depends on the domain and the seniority, and we say so at intake rather than quoting a stock wait."
           }
         },
         {
@@ -131,7 +131,7 @@
           "name": "What engagement models do you offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Part-time (fractional), full-time (dedicated) and outcome-based engagements. We'll recommend the right model for the size and risk of your initiative."
+            "text": "Part-time (fractional) and full-time (dedicated). Where you want the fee discussed against milestones, that model is settled before the manager starts. We recommend the fit for the size and risk of the initiative."
           }
         }
       ]

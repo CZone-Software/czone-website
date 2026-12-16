@@ -72,8 +72,10 @@ export default function Footer() {
               Visit ZLogica →
             </a>
           </p>
-          <p className="mt-3 text-sm leading-relaxed">
-            <Rich value="[Add non-Zoho case studies, then bring back a 'Success Stories' link]" />
+          <p className="mt-4 text-sm leading-relaxed text-white/70">
+            <Link href="/#solved" className="text-white/80 transition hover:text-amber">
+              What we have solved
+            </Link>
           </p>
         </nav>
 

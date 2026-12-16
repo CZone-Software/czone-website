@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { Rich } from "../../components/RichText";
 
 export const metadata = {
   title: "Website Design, Development & SEO Digital Marketing",
@@ -153,9 +152,6 @@ export default function WebServicesPage() {
         <div className="relative mx-auto max-w-6xl px-6">
           <p className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 text-sm font-semibold text-amber backdrop-blur-sm">
             Website Design · Development · SEO · Digital Marketing
-          </p>
-          <p className="mb-4 text-sm">
-            <Rich value="[Add OG image, 1200x630]" />
           </p>
           <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-white md:text-6xl">
             Your complete

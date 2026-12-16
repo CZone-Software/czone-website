@@ -1,7 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
 import JsonLd from "../components/JsonLd";
-import ImageSlot from "../components/ImageSlot";
-import { Rich } from "../components/RichText";
 import ProofStat from "../components/ProofStat";
 import { contact, industries, serviceLinks } from "../lib/nav";
 import { pageMeta } from "../lib/seo";
@@ -102,18 +101,16 @@ export default function Home() {
               </Link>
             </div>
             <ProofStat className="mt-6" />
-            <p className="mt-3 text-sm">
-              <Rich value="[Add OG image, 1200x630]" />
-            </p>
-          </div>
-          <div>
-            <ImageSlot
-              alt="CZone Software team collaborating in the Bengaluru office"
-              note="[Add new hero image of the CZone team/office] [Add new hero image; retire the Zoho partner plaque photo]"
+            </div>
+          <div className="relative aspect-video w-full overflow-hidden rounded-3xl shadow-lift ring-1 ring-ink/5">
+            <Image
+              src="/czone-hero.jpg"
+              alt="IT professionals collaborating on cloud and infrastructure dashboards in a modern office"
+              fill
+              priority
+              sizes="(min-width: 768px) 540px, 100vw"
+              className="object-cover object-center"
             />
-            <p className="mt-3 text-center text-sm font-semibold text-royal">
-              IT staffing · Managed IT operations · Application support
-            </p>
           </div>
         </div>
       </section>
@@ -163,13 +160,35 @@ export default function Home() {
               </article>
             ))}
           </div>
-          <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-end">
+          <div className="mt-8">
             <ProofStat />
-            <p className="text-sm font-medium leading-relaxed text-ink/80">
-              <Rich value="[Add certifications, e.g. ISO 27001, only if held] · [Add a client testimonial with permission]" />
-            </p>
           </div>
         </div>
+      </section>
+
+      <section id="solved" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
+        <h2 className="font-display text-3xl font-bold tracking-tight sm:text-4xl">What we have solved</h2>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink/70">
+          Work we have done for customers, told by sector. No client names, and no figures. Each
+          story sits on the service page it belongs to.
+        </p>
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {[
+            ["/it-staffing-services#use-cases", "Staffing & Sourcing", "Screened cloud, SAP and ServiceNow hires for an NBFC, a retail GCC, a pharma plant and an IT services firm."],
+            ["/managed-it-operations#use-cases", "Managed IT Operations", "SIEM triage, plant networks, cloud-spend reviews and a ServiceNow queue for banks, manufacturers, retail and insurance."],
+            ["/application-infrastructure-support#use-cases", "Application & Infrastructure Support", "Product sustenance, plant databases, lending-app releases and storefront support."],
+            ["/project-management-as-a-service#use-cases", "Project Management as a Service", "Programme RAID, a new PMO, a stalled squad and a multi-vendor cutover."],
+            ["/back-office-services#use-cases", "Back Office Services", "A retail close, pharma payroll workings, a GCC helpdesk and an NBFC document file."],
+          ].map(([href, title, body]) => (
+            <li key={href}>
+              <Link href={href} className="block h-full rounded-2xl border border-ink/10 bg-white p-6 shadow-card transition hover:-translate-y-1 hover:shadow-lift">
+                <h3 className="font-display text-lg font-bold text-royal">{title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-ink/70">{body}</p>
+                <span className="mt-4 inline-block text-sm font-semibold text-royal">Read the use cases →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section id="industries" className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
