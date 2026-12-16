@@ -3,6 +3,7 @@
   "@type": "Organization",
   "@id": "https://www.czonesoftware.com/#organization",
   "name": "CZone Software India Pvt. Ltd.",
+  "legalName": "CZone Software India Pvt. Ltd.",
   "alternateName": "CZone Software",
   "url": "https://www.czonesoftware.com/",
   "logo": "https://www.czonesoftware.com/czone-logo.png",
