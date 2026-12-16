@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import { contact, offices, serviceLinks } from "../lib/nav";
-import { Rich } from "./RichText";
 
 const socials = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/czonesoftware" },
@@ -127,9 +126,6 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10 px-4 py-5 text-center text-xs leading-relaxed text-white/50 sm:px-6">
         <p>© 2026 CZone Software India Pvt. Ltd. All rights reserved. Zoho is a trademark of Zoho Corporation.</p>
-        <p className="mt-2">
-          <Rich value="[Confirm the exact registered company name for schema]" />
-        </p>
       </div>
     </footer>
   );
