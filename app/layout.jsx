@@ -1,6 +1,5 @@
 import "./globals.css";
 import { Bricolage_Grotesque, Public_Sans } from "next/font/google";
-import Script from "next/script";
 import Header from "../components/Header";
 import Footer from "../components/Footer";
 
@@ -17,20 +16,28 @@ const body = Public_Sans({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://czonesoftware.com"),
+  metadataBase: new URL("https://www.czonesoftware.com"),
   title: {
-    default: "CZone Software | Authorized Zoho Partner — Reselling & Implementation",
+    default: "CZone Software | IT Staffing & Managed IT Services India",
     template: "%s | CZone Software",
   },
   description:
-    "CZone Software is an Authorized Zoho Partner helping businesses choose, license, implement and adopt the Zoho ecosystem — from Zoho One and CRM to Books, Desk and custom integrations.",
+    "IT staffing, managed IT operations, application support, project management, back office and web services from Bengaluru and Hyderabad, across India.",
   openGraph: {
-    title: "CZone Software | Authorized Zoho Partner",
-    description:
-      "Zoho reselling, implementation, customisation and support — done right the first time.",
-    url: "https://czonesoftware.com",
-    siteName: "CZone Software",
     type: "website",
+    title: "CZone Software — IT Services, Staffing & Operations Partner in India",
+    description:
+      "Vetted IT talent, 24x7 IT operations, application and infrastructure support, PMaaS, back office and web services — one accountable partner, across India.",
+    url: "https://www.czonesoftware.com/",
+    siteName: "CZone Software",
+    images: [
+      {
+        url: "https://www.czonesoftware.com/og/home.jpg",
+        width: 1200,
+        height: 630,
+        alt: "IT professionals collaborating on cloud and infrastructure dashboards in a modern office, with the CZone Software logo on the glass wall",
+      },
+    ],
   },
 };
 
@@ -41,16 +48,10 @@ export default function RootLayout({ children }) {
         <Header />
         <main>{children}</main>
         <Footer />
-
-        {/* Zoho SalesIQ live chat */}
-        <Script id="zsiq-init" strategy="afterInteractive">
-          {`window.$zoho=window.$zoho||{};$zoho.salesiq=$zoho.salesiq||{ready:function(){}}`}
-        </Script>
-        <Script
-          id="zsiqscript"
-          strategy="afterInteractive"
-          src="https://salesiq.zohopublic.in/widget?wc=siq6e6621bac561027cba47768f37309dc763a3ed29a6905e1068d64603a0315473b8095fbf87b37ad1b4f80ee8f0ac7f03"
-        />
+        {/*
+          Chat widget slot.
+          No chat widget is loaded. Add the replacement widget here when it is ready.
+        */}
       </body>
     </html>
   );

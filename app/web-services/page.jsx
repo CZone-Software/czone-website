@@ -1,10 +1,20 @@
 import Link from "next/link";
-import Image from "next/image";
 
 export const metadata = {
   title: "Website Design, Development & SEO Digital Marketing",
   description:
     "CZone Software delivers professional website design, development and SEO digital marketing services. From responsive websites and e-commerce to Google Ads and social media — your complete digital presence partner.",
+  alternates: {
+    canonical: "https://www.czonesoftware.com/web-services",
+  },
+  openGraph: {
+    type: "website",
+    title: "Website Design, Development & SEO Digital Marketing | CZone Software",
+    description:
+      "CZone Software delivers professional website design, development and SEO digital marketing services. From responsive websites and e-commerce to Google Ads and social media — your complete digital presence partner.",
+    url: "https://www.czonesoftware.com/web-services",
+    siteName: "CZone Software",
+  },
 };
 
 const services = [
@@ -116,7 +126,7 @@ const whys = [
   },
   {
     title: "Built-in enterprise DNA",
-    body: "CZone Software's core practice is enterprise software consulting. Your website benefits from that rigour — proper architecture, security and performance from day one.",
+    body: "CZone Software's core practice is enterprise IT services. Your website benefits from that rigour — proper architecture, security and performance from day one.",
   },
   {
     title: "Transparent reporting",
@@ -244,7 +254,7 @@ export default function WebServicesPage() {
                 Not just another web agency
               </h2>
               <p className="mt-5 text-base leading-relaxed text-ink/65">
-                Most web agencies stop at the launch. We keep going — because a website that doesn't generate leads, rank on search, or convert visitors isn't finished, it's just live.
+                Most web agencies stop at the launch. We keep going — because a website that doesn&apos;t generate leads, rank on search, or convert visitors isn&apos;t finished, it&apos;s just live.
               </p>
               <div className="mt-10 space-y-6">
                 {whys.map((w) => (
@@ -350,13 +360,13 @@ export default function WebServicesPage() {
       <section className="bg-ink py-24">
         <div className="mx-auto max-w-4xl px-6 text-center">
           <p className="mb-4 text-sm font-bold uppercase tracking-widest text-amber">
-            Let's build something
+            Let&apos;s build something
           </p>
           <h2 className="font-display text-3xl font-bold text-white md:text-4xl">
             Ready for a website that actually works?
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-base leading-relaxed text-white/65">
-            Tell us about your project and we'll come back with a proposal, a timeline and a clear price — no obligation.
+            Tell us about your project and we&apos;ll come back with a proposal, a timeline and a clear price — no obligation.
           </p>
           <div className="mt-10 flex flex-wrap justify-center gap-4">
             <Link

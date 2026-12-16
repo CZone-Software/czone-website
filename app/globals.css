@@ -41,6 +41,11 @@ body {
   mask-image: linear-gradient(to bottom, black 30%, transparent 90%);
 }
 
+#services,
+#industries {
+  scroll-margin-top: 5.5rem;
+}
+
 .eyebrow {
   @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.18em] text-royal;
 }

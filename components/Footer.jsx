@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
+import { contact, offices, serviceLinks } from "../lib/nav";
+import { Rich } from "./RichText";
 
 const socials = [
   { label: "LinkedIn", href: "https://www.linkedin.com/company/czonesoftware" },
@@ -13,109 +15,121 @@ export default function Footer() {
   return (
     <footer className="bg-ink text-white">
       <div className="dots-dense dots-fade h-3 w-full opacity-60" aria-hidden="true" />
-      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-4">
-        <div className="md:col-span-1">
-          <div className="flex items-center gap-3">
-            <span className="rounded-xl bg-white p-1.5">
-              <Image src="/czone-mark.png" alt="" width={47} height={36} className="h-8 w-auto" />
-            </span>
-            <span className="font-display text-lg font-bold">CZone Software</span>
+      <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-5">
+        <div className="lg:col-span-1">
+          <div className="inline-flex rounded-xl bg-white p-2">
+            <Image
+              src="/czone-logo.png"
+              alt="CZone Software"
+              width={598}
+              height={490}
+              className="h-20 w-auto"
+            />
           </div>
           <p className="mt-4 text-sm leading-relaxed text-white/70">
-            Authorized Zoho Partner for reselling, implementation, customisation
-            and support.
-          </p>
-          <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-amber/60 px-3 py-1.5 text-xs font-semibold text-amber">
-            Authorized Zoho Partner
+            IT staffing, managed IT operations, application support, project management, back
+            office and web services, from Bengaluru and Hyderabad, across India.
           </p>
         </div>
 
-        <nav aria-label="Footer navigation">
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-white/50">Navigate</h3>
+        <nav aria-label="Footer services">
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/50">Services</p>
           <ul className="mt-4 space-y-2 text-sm">
-            {[
-              ["Home", "/"],
-              ["Zoho Services", "/services"],
-              ["Web & Digital", "/web-services"],
-              ["Success Stories", "/success-stories"],
-              ["About", "/about"],
-              ["Contact", "/contact"],
-            ].map(([label, href]) => (
-              <li key={href}>
-                <Link href={href} className="text-white/80 transition hover:text-amber">
-                  {label}
+            {serviceLinks.map((service) => (
+              <li key={service.href}>
+                <Link href={service.href} className="text-white/80 transition hover:text-amber">
+                  {service.label}
                 </Link>
               </li>
             ))}
           </ul>
         </nav>
 
-        <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-white/50">Zoho Solutions</h3>
-          <ul className="mt-4 grid grid-cols-2 gap-2">
-            {[
-              ["/zoho/one.svg", "Zoho One"],
-              ["/zoho/crm.svg", "Zoho CRM"],
-              ["/zoho/books.svg", "Zoho Books"],
-              ["/zoho/desk.svg", "Zoho Desk"],
-              ["/zoho/people.svg", "Zoho People"],
-              ["/zoho/recruit.svg", "Zoho Recruit"],
-              ["/zoho/analytics.svg", "Zoho Analytics"],
-              ["/zoho/creator.svg", "Zoho Creator"],
-            ].map(([src, alt]) => (
-              <li key={alt} className="flex h-9 items-center rounded-md bg-white px-2.5">
-                <Image src={src} alt={alt} width={84} height={24} className="h-5 w-auto" />
-              </li>
-            ))}
+        <nav aria-label="Footer company">
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/50">Company</p>
+          <ul className="mt-4 space-y-2 text-sm">
+            <li>
+              <Link href="/about" className="text-white/80 transition hover:text-amber">
+                About
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="text-white/80 transition hover:text-amber">
+                Contact
+              </Link>
+            </li>
+            <li>
+              <Link href="/zoho" className="text-white/80 transition hover:text-amber">
+                Zoho
+              </Link>
+            </li>
           </ul>
+          <p className="mt-4 text-sm leading-relaxed text-white/70">
+            Looking for Zoho services? CZone&apos;s Zoho practice is now with ZLogica.{" "}
+            <a
+              href="https://www.zlogica.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-amber hover:underline"
+            >
+              Visit ZLogica →
+            </a>
+          </p>
+          <p className="mt-4 text-sm leading-relaxed text-white/70">
+            <Link href="/#solved" className="text-white/80 transition hover:text-amber">
+              What we have solved
+            </Link>
+          </p>
+        </nav>
+
+        <div>
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/50">Offices</p>
+          <div className="mt-4 space-y-4">
+            {offices.map((office) => (
+              <div key={office.name}>
+                <p className="text-sm font-semibold text-white">{office.name}</p>
+                <p className="mt-1 text-sm leading-relaxed text-white/70">{office.address}</p>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold uppercase tracking-wider text-white/50">Reach out</h3>
+          <p className="text-sm font-semibold uppercase tracking-wider text-white/50">Reach out</p>
           <ul className="mt-4 space-y-2 text-sm">
             <li>
-              <a href="mailto:zoho@czonesoftware.com" className="text-white/80 hover:text-amber">
-                zoho@czonesoftware.com
+              <a href={`mailto:${contact.email}`} className="text-white/80 hover:text-amber">
+                {contact.email}
               </a>
             </li>
             <li>
-              <a href="mailto:contact@czonesoftware.com" className="text-white/80 hover:text-amber">
-                contact@czonesoftware.com
+              <a href={contact.phoneHref} className="text-white/80 hover:text-amber">
+                {contact.phoneDisplay}
               </a>
-            </li>
-            <li>
-              <a href="tel:+917386031488" className="text-white/80 hover:text-amber">
-                +91 73860 31488
-              </a>
-            </li>
-            <li className="pt-1 leading-relaxed text-white/60">
-              71, 6th Main Rd, HAL 2nd Stage,
-              <br />
-              Indiranagar, Bengaluru,
-              <br />
-              Karnataka 560008, India
             </li>
           </ul>
-          <h3 className="mt-6 text-sm font-semibold uppercase tracking-wider text-white/50">Socials</h3>
+          <p className="mt-6 text-sm font-semibold uppercase tracking-wider text-white/50">Socials</p>
           <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-            {socials.map((s) => (
-              <li key={s.label}>
+            {socials.map((social) => (
+              <li key={social.label}>
                 <a
-                  href={s.href}
+                  href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/80 transition hover:text-amber"
                 >
-                  {s.label}
+                  {social.label}
                 </a>
               </li>
             ))}
           </ul>
         </div>
       </div>
-      <div className="border-t border-white/10 py-5 text-center text-xs text-white/50">
-        © {new Date().getFullYear()} CZone Software. All rights reserved. Zoho and Zoho product
-        names are trademarks of Zoho Corporation.
+      <div className="border-t border-white/10 px-4 py-5 text-center text-xs leading-relaxed text-white/50 sm:px-6">
+        <p>© 2026 CZone Software India Pvt. Ltd. All rights reserved. Zoho is a trademark of Zoho Corporation.</p>
+        <p className="mt-2">
+          <Rich value="[Confirm the exact registered company name for schema]" />
+        </p>
       </div>
     </footer>
   );
