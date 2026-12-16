@@ -105,7 +105,7 @@ export default function Home() {
           <div className="relative aspect-video w-full overflow-hidden rounded-3xl shadow-lift ring-1 ring-ink/5">
             <Image
               src="/czone-hero.jpg"
-              alt="IT professionals collaborating on cloud and infrastructure dashboards in a modern office"
+              alt="IT professionals collaborating on cloud and infrastructure dashboards in a modern office, with the CZone Software logo on the glass wall"
               fill
               priority
               sizes="(min-width: 768px) 540px, 100vw"

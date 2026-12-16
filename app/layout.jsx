@@ -35,7 +35,7 @@ export const metadata = {
         url: "https://www.czonesoftware.com/og/home.jpg",
         width: 1200,
         height: 630,
-        alt: "IT professionals collaborating on cloud and infrastructure dashboards in a modern office",
+        alt: "IT professionals collaborating on cloud and infrastructure dashboards in a modern office, with the CZone Software logo on the glass wall",
       },
     ],
   },

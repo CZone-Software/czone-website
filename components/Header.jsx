@@ -27,19 +27,16 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-ink/10 bg-white/90 backdrop-blur">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-3" aria-label="CZone Software home">
+      <div className="mx-auto flex h-20 max-w-6xl items-center justify-between gap-4 px-4 sm:px-6">
+        <Link href="/" className="flex shrink-0 items-center" aria-label="CZone Software home">
           <Image
-            src="/czone-mark.png"
-            alt=""
-            width={52}
-            height={40}
+            src="/czone-logo.png"
+            alt="CZone Software"
+            width={598}
+            height={490}
             priority
-            className="h-9 w-auto"
+            className="h-14 w-auto sm:h-16"
           />
-          <span className="font-display text-lg font-bold leading-none tracking-tight">
-            CZone <span className="text-royal">Software</span>
-          </span>
         </Link>
 
         <nav className="hidden items-center gap-6 lg:flex" aria-label="Main">

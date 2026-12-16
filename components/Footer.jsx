@@ -17,11 +17,14 @@ export default function Footer() {
       <div className="dots-dense dots-fade h-3 w-full opacity-60" aria-hidden="true" />
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-5">
         <div className="lg:col-span-1">
-          <div className="flex items-center gap-3">
-            <span className="rounded-xl bg-white p-1.5">
-              <Image src="/czone-mark.png" alt="" width={47} height={36} className="h-8 w-auto" />
-            </span>
-            <span className="font-display text-lg font-bold">CZone Software</span>
+          <div className="inline-flex rounded-xl bg-white p-2">
+            <Image
+              src="/czone-logo.png"
+              alt="CZone Software"
+              width={598}
+              height={490}
+              className="h-20 w-auto"
+            />
           </div>
           <p className="mt-4 text-sm leading-relaxed text-white/70">
             IT staffing, managed IT operations, application support, project management, back
